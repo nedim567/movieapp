@@ -1,0 +1,90 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#08111f;
+  color:white;
+  font-family:'Poppins', sans-serif;
+  min-height:100vh;
+  padding:50px 5%;
+}
+
+.back-btn{
+  color:white;
+  text-decoration:none;
+  display:inline-block;
+  margin-bottom:40px;
+  background:#15243f;
+  padding:12px 20px;
+  border-radius:12px;
+}
+
+.details-container{
+  display:grid;
+  grid-template-columns:350px 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.details-container img{
+  width:100%;
+  border-radius:24px;
+}
+
+.type{
+  background:#7c5cff;
+  padding:8px 16px;
+  border-radius:30px;
+  display:inline-block;
+  margin-bottom:20px;
+}
+
+.details-content h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.rating{
+  margin-bottom:25px;
+  color:#ffd166;
+  font-size:20px;
+}
+
+.details-content p{
+  line-height:1.9;
+  color:#d1d5db;
+  margin-bottom:35px;
+}
+
+.buttons{
+  display:flex;
+  gap:15px;
+}
+
+.buttons button{
+  border:none;
+  padding:16px 26px;
+  border-radius:14px;
+  background:#7c5cff;
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.buttons .secondary{
+  background:#15243f;
+}
+
+@media(max-width:900px){
+
+  .details-container{
+    grid-template-columns:1fr;
+  }
+
+  .details-content h1{
+    font-size:40px;
+  }
+}

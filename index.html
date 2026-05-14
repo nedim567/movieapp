@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MovieApp</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+
+    <div class="logo">MovieApp</div>
+
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#">TV Shows</a>
+      <a href="#">Favorites</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <span class="tag">Trending Now</span>
+
+      <h1>Discover Amazing Movies & TV Shows</h1>
+
+      <p>
+        Browse trending content, open full details pages,
+        search instantly and save your favorites.
+      </p>
+
+      <div class="hero-buttons">
+        <button>Explore</button>
+        <button class="secondary">Watch Trailer</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SEARCH -->
+
+  <section class="search-section">
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search movies or TV shows..."
+    >
+
+  </section>
+
+  <!-- FILTERS -->
+
+  <section class="filters">
+
+    <button class="filter-btn active" data-filter="all">
+      All
+    </button>
+
+    <button class="filter-btn" data-filter="movie">
+      Movies
+    </button>
+
+    <button class="filter-btn" data-filter="tv">
+      TV Shows
+    </button>
+
+  </section>
+
+  <!-- MOVIES -->
+
+  <main class="movies-grid" id="moviesGrid"></main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
